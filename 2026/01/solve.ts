@@ -3,12 +3,22 @@ const assert = require('assert');
 
 
 
-function solveOne(data: string): any{
-	const counts = data.trim().split('\n').map(Number).reduce((counts, num) => {
-		counts[num] = (counts[num] || 0) + 1;
-		return counts;
-	}, {})
-	return Object.entries(counts).sort(([akey, avalue], [bkey, bvalue]) => avalue - bvalue).reverse().slice(0, 3).map(([num]) => num).reduce((num, next) => num * next, 1)
+function solve(data: string, common: 'Most' | 'Least'): any {
+	return Object.entries(
+		data.trim().split('\n')
+			.map(Number)
+			.reduce((counts, number) => ({
+				...counts,
+				[number]: (counts[number] || 0) + 1
+			}), {} as Record<number, number>))
+		.sort(common === 'Most' ? ([_, a], [__, b]) => b - a : ([_, a], [__, b]) => a - b)
+		.slice(0, 3)
+		.map(([num]) => +num)
+		.reduce((num, next) => num * next, 1)
+}
+
+function solveOne(data: string): any {
+	return solve(data, 'Most')
 }
 
 
@@ -39,12 +49,8 @@ function solveOne(data: string): any{
 })();
 
 
-function solveTwo(data: string): any{
-	const counts = data.trim().split('\n').map(Number).reduce((counts, num) => {
-		counts[num] = (counts[num] || 0) + 1;
-		return counts;
-	}, {})
-	return Object.entries(counts).sort(([akey, avalue], [bkey, bvalue]) => avalue - bvalue).slice(0, 3).map(([num]) => num).reduce((num, next) => num * next, 1)
+function solveTwo(data: string): any {
+	return solve(data, 'Least')
 }
 
 
