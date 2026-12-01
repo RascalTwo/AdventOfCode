@@ -7,6 +7,7 @@ Here is my code for Advent of Code
 - [Advent Of Code](#advent-of-code)
   - [Table of Contents](#table-of-contents)
   - [Placements](#placements)
+  - [2026](#2026)
   - [2024](#2024)
   - [2022](#2022)
 
@@ -15,6 +16,12 @@ Here is my code for Advent of Code
 |                              2023                               |                              2022                               |                              2021                               |                              2020                               |                              2019                               | 2018                                                            | 2017                                                            |
 | :-------------------------------------------------------------: | :-------------------------------------------------------------: | :-------------------------------------------------------------: | :-------------------------------------------------------------: | :-------------------------------------------------------------: | --------------------------------------------------------------- | --------------------------------------------------------------- |
 | [![2023](media/2023-placements.png)](media/2023-placements.png) | [![2022](media/2022-placements.png)](media/2022-placements.png) | [![2021](media/2021-placements.png)](media/2021-placements.png) | [![2020](media/2020-placements.png)](media/2020-placements.png) | [![2019](media/2019-placements.png)](media/2019-placements.png) | [![2018](media/2018-placements.png)](media/2018-placements.png) | [![2017](media/2017-placements.png)](media/2017-placements.png) |
+
+## 2026
+
+| Day |                                             Solving Video                                              |
+| :-: | :----------------------------------------------------------------------------------------------------: |
+| 01  | [![YouTube Video](https://img.youtube.com/vi/3Dbtum-9gzo/hqdefault.jpg)](https://youtu.be/3Dbtum-9gzo) |
 
 ## 2024
 
