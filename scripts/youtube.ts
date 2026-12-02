@@ -15,6 +15,13 @@ const SCOPES = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.g
 const VIDEO_EXT = /\.(mkv|mp4|mov|flv)$/i;
 const OUTPUTS = new Set(['joined.mkv', 'video.mkv']);
 
+/** The day's inbox, `<AOC_RECORDINGS_DIR>/<year>/<DD>`, the root set in the repo's .env. */
+export function inbox(year: string, day: string, root = process.env.AOC_RECORDINGS_DIR) {
+	if (!root) throw new Error('AOC_RECORDINGS_DIR is not set: add it to .env (see .env.example)');
+	if (!/^\d{4}$/.test(year) || !/^\d{1,2}$/.test(day)) throw new Error(`expected <year> <day>, got "${year}" "${day}"`);
+	return path.join(root, year, day.padStart(2, '0'));
+}
+
 function run(cmd: string, args: string[]) {
 	return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
 }
@@ -140,6 +147,8 @@ async function upload(o: Record<string, string>) {
 }
 
 function selftest() {
+	assert.equal(inbox('2026', '1', 'G:\\Rec'), path.join('G:\\Rec', '2026', '01'));
+	assert.throws(() => inbox('2026', '1', ''), /AOC_RECORDINGS_DIR/);
 	assert.equal(concatLine(`C:\\Rec\\it's.mkv`), `file 'C:/Rec/it'\\''s.mkv'`);
 	// Dec 1 evening in Chicago (CST, UTC-6) → Dec 2 12:00 CST = 18:00Z
 	assert.equal(nextDayAt(12, new Date('2026-12-02T03:00:00Z')).toISOString(), '2026-12-02T18:00:00.000Z');
@@ -154,8 +163,10 @@ function flags(args: string[]) {
 	return o;
 }
 
+if (fs.existsSync('.env')) process.loadEnvFile('.env');
 const [cmd, ...rest] = process.argv.slice(2);
 const commands: Record<string, () => unknown> = {
+	inbox: () => console.log(inbox(rest[0], rest[1])),
 	join: () => join(rest[0]),
 	mux: () => mux(rest[0], rest[1]),
 	login,
@@ -164,7 +175,7 @@ const commands: Record<string, () => unknown> = {
 	selftest,
 };
 if (!commands[cmd]) {
-	console.error('usage: youtube.ts join <dir> | mux <dir> <srt> | login | upload --file --title --description <file> --captions <srt> --playlist <title> [--tags a,b] [--publish-at ISO] | publish-at | selftest');
+	console.error('usage: youtube.ts inbox <year> <day> | join <dir> | mux <dir> <srt> | login | upload --file --title --description <file> --captions <srt> --playlist <title> [--tags a,b] [--publish-at ISO] | publish-at | selftest');
 	process.exit(2);
 }
 Promise.resolve().then(commands[cmd]).catch(e => { console.error(e.message ?? e); process.exit(1); });
