@@ -64,9 +64,8 @@ function mux(dir: string, srt: string) {
 	console.log(JSON.stringify({ video: out }, null, 2));
 }
 
-/** The UTC instant of `hour`:00 America/Chicago on the day after `now` (in Chicago). */
-export function nextDayAt(hour: number, now = new Date()) {
-	const tz = 'America/Chicago';
+/** The UTC instant of `hour`:00 on the day after `now`, both in time zone `tz` (default: this machine's). */
+export function nextDayAt(hour: number, now = new Date(), tz = Intl.DateTimeFormat().resolvedOptions().timeZone) {
 	const ymd = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now).split('-').map(Number);
 	const guess = Date.UTC(ymd[0], ymd[1] - 1, ymd[2] + 1, hour);
 	const wall = new Date(new Date(guess).toLocaleString('en-US', { timeZone: tz })).getTime() - new Date(new Date(guess).toLocaleString('en-US', { timeZone: 'UTC' })).getTime();
@@ -147,13 +146,14 @@ async function upload(o: Record<string, string>) {
 }
 
 function selftest() {
-	assert.equal(inbox('2026', '1', 'G:\\Rec'), path.join('G:\\Rec', '2026', '01'));
+	assert.equal(inbox('2026', '1', 'X:\\Rec'), path.join('X:\\Rec', '2026', '01'));
 	assert.throws(() => inbox('2026', '1', ''), /AOC_RECORDINGS_DIR/);
-	assert.equal(concatLine(`C:\\Rec\\it's.mkv`), `file 'C:/Rec/it'\\''s.mkv'`);
-	// Dec 1 evening in Chicago (CST, UTC-6) → Dec 2 12:00 CST = 18:00Z
-	assert.equal(nextDayAt(12, new Date('2026-12-02T03:00:00Z')).toISOString(), '2026-12-02T18:00:00.000Z');
-	// Across the DST change (2027-03-14): Mar 13 → Mar 14 12:00 CDT (UTC-5) = 17:00Z
-	assert.equal(nextDayAt(12, new Date('2027-03-13T18:00:00Z')).toISOString(), '2027-03-14T17:00:00.000Z');
+	assert.equal(concatLine(`X:\\Rec\\it's.mkv`), `file 'X:/Rec/it'\\''s.mkv'`);
+	const ny = 'America/New_York';
+	// Dec 1 evening in New York (EST, UTC-5) → Dec 2 12:00 EST = 17:00Z
+	assert.equal(nextDayAt(12, new Date('2026-12-02T03:00:00Z'), ny).toISOString(), '2026-12-02T17:00:00.000Z');
+	// Across the DST change (2027-03-14): Mar 13 → Mar 14 12:00 EDT (UTC-4) = 16:00Z
+	assert.equal(nextDayAt(12, new Date('2027-03-13T18:00:00Z'), ny).toISOString(), '2027-03-14T16:00:00.000Z');
 	console.log('selftest ok');
 }
 

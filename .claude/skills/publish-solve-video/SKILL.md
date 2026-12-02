@@ -31,9 +31,9 @@ Inputs: the day (and the year, default the current one). `<DD>` is the day zero-
    - the full description;
    - the tags, `advent of code,aoc,<year>` plus the language of each `solve.*` file in `<year>\<DD>\` that differs from its copy in `template\` (untouched stubs don't count; e.g. `typescript`);
    - the playlist, `Advent of Code` (the channel's existing one, shared by every year);
-   - the publish time. The default is 12:00 Central the next day; print it with `publish-at` and show it in Central time. They may give another time; pass it to the upload as ISO 8601.
+   - the publish time. The default is 12:00 the next day in this machine's time zone; print it with `publish-at` and show it in local time. They may give another time; pass it to the upload as ISO 8601.
 7. **Upload.** Run `upload --file <inbox>\video.mkv --title "<title>" --description <inbox>\description.txt --captions <inbox>\captions.srt --playlist "Advent of Code" --tags <tags>` (add `--publish-at <ISO>` if the user changed the time). It uploads the video as private with `publishAt` set, adds the caption track, and adds the video to the playlist. It prints `videoId` and `url`. If it fails after the video uploaded, the error says which step failed; finish that step by hand, never re-upload.
 8. **README.** Add a row to the year's table in `README.md`, in the same form as the 2024 rows:
    `| <DD>  | [![YouTube Video](https://img.youtube.com/vi/<id>/hqdefault.jpg)](https://youtu.be/<id>) |`
    If there's no `## <year>` section, add one above the newest year section, with the same header as 2024 and an entry in the table of contents. Commit only `README.md` with the message `Add <year> Day <DD> Solving Video`. Don't push.
-9. **Report** the URL, the publish time in Central, and the commit. Keep every file in the inbox; nothing gets deleted.
+9. **Report** the URL, the publish time in local time, and the commit. Keep every file in the inbox; nothing gets deleted.
