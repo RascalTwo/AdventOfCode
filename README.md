@@ -8,7 +8,9 @@ Here is my code for Advent of Code
   - [Table of Contents](#table-of-contents)
   - [Placements](#placements)
   - [2026](#2026)
+  - [2025](#2025)
   - [2024](#2024)
+  - [2023](#2023)
   - [2022](#2022)
 
 ## Placements
@@ -23,6 +25,19 @@ Here is my code for Advent of Code
 | :-: | :----------------------------------------------------------------------------------------------------: |
 | 01  | [![YouTube Video](https://img.youtube.com/vi/3Dbtum-9gzo/hqdefault.jpg)](https://youtu.be/3Dbtum-9gzo) |
 
+## 2025
+
+| Day |                                             Solving Video                                              |
+| :-: | :----------------------------------------------------------------------------------------------------: |
+| 01  | [![YouTube Video](https://img.youtube.com/vi/k0W_y_78z7U/hqdefault.jpg)](https://youtu.be/k0W_y_78z7U) |
+| 02  | [![YouTube Video](https://img.youtube.com/vi/Im049k6S_x8/hqdefault.jpg)](https://youtu.be/Im049k6S_x8) |
+| 03  | [![YouTube Video](https://img.youtube.com/vi/b8lLpkVtf14/hqdefault.jpg)](https://youtu.be/b8lLpkVtf14) |
+| 04  | [![YouTube Video](https://img.youtube.com/vi/CJz0ae_3HVg/hqdefault.jpg)](https://youtu.be/CJz0ae_3HVg) |
+| 05  | [![YouTube Video](https://img.youtube.com/vi/iImgi9rOFe4/hqdefault.jpg)](https://youtu.be/iImgi9rOFe4) |
+| 06  | [![YouTube Video](https://img.youtube.com/vi/in3C4T8DMpg/hqdefault.jpg)](https://youtu.be/in3C4T8DMpg) |
+| 07  | [![YouTube Video](https://img.youtube.com/vi/GEmWMFdvuIU/hqdefault.jpg)](https://youtu.be/GEmWMFdvuIU) |
+| 08  | [![YouTube Video](https://img.youtube.com/vi/mjr5fqkW6VM/hqdefault.jpg)](https://youtu.be/mjr5fqkW6VM) |
+
 ## 2024
 
 | Day |                                             Solving Video                                              |
@@ -31,6 +46,27 @@ Here is my code for Advent of Code
 | 02  | [![YouTube Video](https://img.youtube.com/vi/n4Tz04yMCJ0/hqdefault.jpg)](https://youtu.be/n4Tz04yMCJ0) |
 | 03  | [![YouTube Video](https://img.youtube.com/vi/lP0IJkklaOM/hqdefault.jpg)](https://youtu.be/lP0IJkklaOM) |
 | 04  | [![YouTube Video](https://img.youtube.com/vi/26yifci91og/hqdefault.jpg)](https://youtu.be/26yifci91og) |
+| 05  | [![YouTube Video](https://img.youtube.com/vi/qgalB44Y7hg/hqdefault.jpg)](https://youtu.be/qgalB44Y7hg) |
+| 06  | [![Part 1](https://img.youtube.com/vi/xIViwgvsKp8/hqdefault.jpg)](https://youtu.be/xIViwgvsKp8) [![Part 2](https://img.youtube.com/vi/zTXXh2ncKOI/hqdefault.jpg)](https://youtu.be/zTXXh2ncKOI) |
+| 07  | [![YouTube Video](https://img.youtube.com/vi/3cdIpzyS89w/hqdefault.jpg)](https://youtu.be/3cdIpzyS89w) |
+| 08  | [![YouTube Video](https://img.youtube.com/vi/oNIzLt2ECp0/hqdefault.jpg)](https://youtu.be/oNIzLt2ECp0) |
+| 09  | [![YouTube Video](https://img.youtube.com/vi/jTPiXD86LLM/hqdefault.jpg)](https://youtu.be/jTPiXD86LLM) |
+| 10  | [![YouTube Video](https://img.youtube.com/vi/rx4zQzR_AWo/hqdefault.jpg)](https://youtu.be/rx4zQzR_AWo) |
+| 11  | [![YouTube Video](https://img.youtube.com/vi/oHF8drhmyFw/hqdefault.jpg)](https://youtu.be/oHF8drhmyFw) |
+| 12  | [![YouTube Video](https://img.youtube.com/vi/YpkowbrrlOA/hqdefault.jpg)](https://youtu.be/YpkowbrrlOA) |
+
+## 2023
+
+| Day |                                             Solving Video                                              |
+| :-: | :----------------------------------------------------------------------------------------------------: |
+| 01  | [![YouTube Video](https://img.youtube.com/vi/PUewALSaTgc/hqdefault.jpg)](https://youtu.be/PUewALSaTgc) |
+| 02  | [![YouTube Video](https://img.youtube.com/vi/WnBxF4pQKQ0/hqdefault.jpg)](https://youtu.be/WnBxF4pQKQ0) |
+| 03  | [![YouTube Video](https://img.youtube.com/vi/CmxznIRUGG4/hqdefault.jpg)](https://youtu.be/CmxznIRUGG4) |
+| 04  | [![YouTube Video](https://img.youtube.com/vi/AJt8AYyvVqQ/hqdefault.jpg)](https://youtu.be/AJt8AYyvVqQ) |
+| 05  | [![YouTube Video](https://img.youtube.com/vi/zRKJwdWsG9g/hqdefault.jpg)](https://youtu.be/zRKJwdWsG9g) |
+| 07  | [![YouTube Video](https://img.youtube.com/vi/L9b2un9pO6o/hqdefault.jpg)](https://youtu.be/L9b2un9pO6o) |
+| 08  | [![YouTube Video](https://img.youtube.com/vi/ebNkVjzv7HU/hqdefault.jpg)](https://youtu.be/ebNkVjzv7HU) |
+| 09  | [![YouTube Video](https://img.youtube.com/vi/Kat2WgEUMmo/hqdefault.jpg)](https://youtu.be/Kat2WgEUMmo) |
 
 ## 2022
 
